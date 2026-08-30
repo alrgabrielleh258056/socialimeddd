@@ -1,3 +1,270 @@
-:root{--深:#202432;--灰:#707686;--線:#e9eaf0;--底:#f7f7fb;--紫:#6559dd;--淡紫:#efedff;--綠:#2f9d75;--橘:#ee9a5c}*{box-sizing:border-box}body{margin:0;background:var(--底);color:var(--深);font-family:ui-sans-serif,"Noto Sans TC","PingFang TC",sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.側欄{position:fixed;z-index:5;top:0;bottom:0;width:245px;padding:29px 15px;background:#fff;border-right:1px solid var(--線);display:flex;flex-direction:column}.品牌{display:flex;align-items:center;gap:10px;padding:0 13px;text-decoration:none;color:var(--深);font-size:20px;font-weight:800}.品牌圖示{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:var(--紫);color:#fff}.側欄標題{margin:38px 13px 10px;color:#a0a5b0;font-size:11px;font-weight:700}.主選單,.平台選單{display:grid;gap:3px}.選單項目,.平台項目{border:0;background:transparent;padding:11px 13px;border-radius:9px;color:#6f7482;text-align:left;font-size:14px}.選單項目 span{font-size:19px;margin-right:9px}.選單項目 b,.平台項目 b{float:right;font-size:11px}.選單項目.啟用{background:var(--淡紫);color:var(--紫);font-weight:700}.平台項目 i{display:inline-block;width:10px;height:10px;margin-right:10px;border-radius:3px}.側欄底部{margin-top:auto}.同步提示{display:flex;align-items:center;gap:9px;padding:12px;background:#f7faf8;border-radius:10px;color:#62776c}.同步提示>span{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#dff3e8;color:#31966b}.同步提示 b,.同步提示 small{display:block;font-size:11px}.同步提示 small{margin-top:2px;color:#99a79f;font-size:9px}.說明按鈕{width:100%;margin-top:10px;padding:8px;border:0;background:transparent;color:#8e94a0;font-size:12px;text-align:left}main{margin-left:245px;min-height:100vh}.頂部{min-height:122px;padding:27px 5vw;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--線)}.麵包屑{margin:0 0 7px;color:#a3a7b0;font-size:12px}.麵包屑 span{color:var(--紫)}h1,h2,h3,p{margin-top:0}h1{margin-bottom:0;font-size:27px}.頂部操作{display:flex;gap:11px;align-items:center}.搜尋欄{display:flex;align-items:center;gap:7px;width:245px;padding:10px 12px;border:1px solid #e4e5eb;border-radius:9px;color:#a0a5b0}.搜尋欄 input{width:100%;border:0;outline:0;color:var(--深);font-size:12px}.新增按鈕,.儲存按鈕{border:0;border-radius:9px;background:var(--紫);color:#fff;padding:11px 16px;font-size:13px;font-weight:700}.內容區{max-width:1250px;margin:auto;padding:30px 5vw 70px}.摘要列{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}.摘要列 article{display:flex;align-items:center;gap:15px;padding:20px;background:#fff;border:1px solid var(--線);border-radius:12px}.摘要圖示{display:grid;place-items:center;width:43px;height:43px;border-radius:12px;font-size:21px}.摘要圖示.紫{color:var(--紫);background:var(--淡紫)}.摘要圖示.橘{color:#dc7c3a;background:#fff0e5}.摘要圖示.綠{color:var(--綠);background:#e3f5ed}.摘要列 small{display:block;color:#8e93a0;font-size:12px}.摘要列 strong{display:block;margin:1px 0;font-size:24px}.摘要列 p{margin:0;color:#a1a5ae;font-size:10px}.好友區塊{margin-top:34px}.列表工具列{display:flex;justify-content:space-between;align-items:end}.列表工具列 h2{margin:0 0 5px;font-size:19px}.列表工具列 p{margin:0;color:#989da8;font-size:12px}.工具按鈕組{display:flex;gap:7px}.工具按鈕組 button{border:1px solid #e3e5ea;background:#fff;border-radius:7px;padding:8px 10px;color:#707685;font-size:11px}.分類篩選{display:flex;gap:8px;margin:23px 0 18px;overflow:auto}.分類按鈕{flex:none;border:1px solid #e2e4e9;border-radius:20px;background:#fff;padding:7px 13px;color:#747987;font-size:12px}.分類按鈕.啟用{border-color:var(--紫);background:var(--淡紫);color:var(--紫);font-weight:700}.好友格線{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.好友卡{position:relative;padding:18px;background:#fff;border:1px solid var(--線);border-radius:12px}.卡片頂部{display:flex;align-items:flex-start;justify-content:space-between}.頭像{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;color:#fff;font-size:17px;font-weight:800}.平台標籤{padding:5px 8px;border-radius:6px;background:#f4f5f8;color:#777c89;font-size:10px}.收藏鈕{position:absolute;right:17px;top:50px;border:0;background:transparent;color:#c9cbd3;font-size:20px}.收藏鈕.已收藏{color:#ed8191}.好友名稱{margin:15px 0 3px;font-size:16px}.帳號{margin:0;color:#898f9a;font-size:12px}.好友卡 hr{margin:16px 0 12px;border:0;border-top:1px solid #f0f0f3}.卡片底部{display:flex;justify-content:space-between}.分類標籤{padding:5px 8px;border-radius:5px;background:#f3f3f8;color:#777b88;font-size:10px}.日期{color:#aaadb6;font-size:10px}.備註{min-height:31px;margin:12px 0 0;color:#777d8a;font-size:11px;line-height:1.5}.空白狀態{padding:75px 20px;text-align:center;background:#fff;border:1px dashed #d9dbe4;border-radius:12px}.空白狀態>span{font-size:36px;color:#a5a0e9}.空白狀態 h3{margin:9px 0 5px}.空白狀態 p{color:#9297a2;font-size:13px}.彈窗遮罩{position:fixed;z-index:10;inset:0;background:#25253660}.側邊表單{position:fixed;z-index:11;top:0;right:0;width:min(430px,100%);height:100%;padding:27px;background:#fff;box-shadow:-20px 0 50px #11122417;transform:translateX(110%);transition:.3s}.側邊表單.顯示{transform:translateX(0)}.表單標題{display:flex;justify-content:space-between;align-items:start;border-bottom:1px solid var(--線);padding-bottom:21px}.表單標題 p{margin:0 0 5px;color:var(--紫);font-size:11px;font-weight:700}.表單標題 h2{margin:0;font-size:23px}.關閉按鈕{border:0;background:#f3f3f6;border-radius:50%;width:30px;height:30px;color:#777b85;font-size:22px}form{display:grid;gap:17px;margin-top:24px}form label{display:grid;gap:7px;color:#595e6c;font-size:12px;font-weight:700}form input,form select,form textarea{width:100%;padding:11px;border:1px solid #e0e2e8;border-radius:8px;outline-color:var(--紫);color:var(--深);background:#fff;font-size:13px;font-weight:400}form textarea{height:82px;resize:none}.收藏列{display:flex;align-items:center!important;grid-template-columns:auto auto 1fr;gap:7px!important}.收藏列 input{width:16px}.收藏列 span{color:#ed8191;font-size:17px}.儲存按鈕{margin-top:4px;padding:13px}.說明彈窗{position:fixed;z-index:12;top:50%;left:50%;width:min(380px,calc(100% - 36px));padding:34px 28px 28px;background:#fff;border-radius:17px;box-shadow:0 20px 55px #20203240;transform:translate(-50%,-50%);text-align:center}.說明彈窗 .關閉按鈕{position:absolute;top:14px;right:14px}.說明圖示{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 17px;border-radius:16px;background:var(--淡紫);color:var(--紫);font-size:25px}.說明彈窗 p{color:#7d8290;font-size:13px;line-height:1.7}.手機選單{display:none}@media(max-width:950px){.好友格線{grid-template-columns:repeat(2,1fr)}}@media(max-width:700px){.側欄{transform:translateX(-100%);transition:.25s}.側欄.打開{transform:translateX(0)}.手機選單{display:block;border:0;background:none;font-size:22px;margin-right:12px}.頂部{min-height:82px;padding:17px 20px}.頂部>div:first-of-type{margin-right:auto}.頂部操作{gap:0}.搜尋欄{width:36px;padding:8px;border:0}.搜尋欄 input{display:none}.新增按鈕{padding:10px 11px}.新增按鈕 span{margin:0;font-size:21px}.內容區{padding:22px 20px 50px}.摘要列{grid-template-columns:1fr;gap:9px}.摘要列 article{padding:15px}.好友格線{grid-template-columns:1fr}.工具按鈕組 button:first-child{display:none}h1{font-size:22px}.麵包屑{display:none}.側邊表單{padding:22px}}
-.示範匯入{width:100%;margin:0 0 10px;padding:9px;border:1px dashed #bdb7ee;border-radius:8px;background:#faf9ff;color:var(--紫);font-size:11px;font-weight:700}
-.匯入通知{display:flex;align-items:center;gap:14px;margin-bottom:18px;padding:16px 18px;border:1px solid #d9d5ff;border-radius:12px;background:linear-gradient(100deg,#f2f0ff,#fff)}.通知鈴鐺{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:11px;background:var(--紫);color:#fff}.匯入通知 strong{font-size:13px}.匯入通知 strong span{color:var(--紫)}.匯入通知 p{margin:3px 0 0;color:#878b99;font-size:11px}.匯入通知 button{margin-left:auto;flex:none;border:0;background:transparent;color:var(--紫);font-size:12px;font-weight:800}.來源列{display:flex;align-items:center;gap:6px;margin-top:11px;color:#9b9fac;font-size:10px}.來源點{width:6px;height:6px;border-radius:50%;background:#6d62df}@media(max-width:700px){.匯入通知{align-items:flex-start;padding:14px}.匯入通知 p{line-height:1.5}.匯入通知 button{padding:2px 0}.示範匯入{display:none}}
+/* ============================================================
+   好友小簿｜視覺系統 v2
+   動效參數參考自 naomi-portfolio（ease-out-expo / 分層延遲 / 玻璃擬態）
+   ============================================================ */
+
+:root{
+  --墨:#15161f;
+  --霧灰:#6b7086;
+  --邊線:#e7e6f2;
+  --淡邊線:#f1f0f9;
+  --底:#f8f7fb;
+  --卡面:#ffffff;
+  --紫:#5a4bdb;
+  --深紫:#4335c2;
+  --淡紫:#efecff;
+  --紫光:rgba(90,75,219,.35);
+  --綠:#00b48a;
+  --淡綠:#e1f8f1;
+  --綠光:rgba(0,180,138,.32);
+  --橘:#e2984f;
+  --淡橘:#fff1e2;
+  --粉:#e8698f;
+  --圓-小:8px;--圓-中:14px;--圓-大:20px;--圓-膠:999px;
+  --陰影-淺:0 2px 10px -4px rgba(21,22,31,.08);
+  --陰影-中:0 14px 32px -12px rgba(21,22,31,.16);
+  --陰影-深:0 26px 64px -18px rgba(21,22,31,.24);
+  --緩動:cubic-bezier(.16,1,.3,1);
+  --緩動2:cubic-bezier(.22,1,.36,1);
+  --快:.3s;--中:.5s;--慢:.8s;
+}
+
+*{box-sizing:border-box}
+::selection{background:var(--紫);color:#fff}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--底);color:var(--墨);font-family:"Plus Jakarta Sans","Noto Sans TC","PingFang TC",ui-sans-serif,sans-serif;-webkit-font-smoothing:antialiased}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+a{color:inherit}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-thumb{background:#dcdaee;border-radius:99px;border:3px solid var(--底)}
+::-webkit-scrollbar-track{background:transparent}
+:focus-visible{outline:2px solid var(--紫);outline-offset:2px}
+
+/* ---------- 自訂游標（僅精確指標裝置） ---------- */
+.游標點,.游標環{position:fixed;top:0;left:0;pointer-events:none;z-index:200;border-radius:50%;transform:translate(-50%,-50%);will-change:transform}
+.游標點{width:8px;height:8px;background:var(--紫);transition:width var(--快) var(--緩動2),height var(--快) var(--緩動2),background var(--快)}
+.游標環{width:34px;height:34px;border:1.5px solid var(--紫);opacity:.45;transition:width var(--中) var(--緩動2),height var(--中) var(--緩動2),border-color var(--中),opacity var(--快)}
+.游標點.懸浮{width:10px;height:10px;background:var(--綠)}
+.游標環.懸浮{width:56px;height:56px;border-color:var(--綠);opacity:.3}
+body.自訂游標{cursor:none}
+body.自訂游標 input,body.自訂游標 textarea,body.自訂游標 select{cursor:auto}
+@media(pointer:coarse){.游標點,.游標環{display:none}}
+
+/* ---------- 側欄 ---------- */
+.側欄{position:fixed;z-index:5;top:0;bottom:0;width:250px;padding:29px 15px;background:#fff;border-right:1px solid var(--邊線);display:flex;flex-direction:column}
+.品牌{display:flex;align-items:center;gap:10px;padding:0 13px;text-decoration:none;color:var(--墨);font-size:20px;font-weight:800;letter-spacing:-.02em}
+.品牌圖示{display:grid;place-items:center;width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,var(--紫),var(--深紫));color:#fff;box-shadow:0 8px 16px -6px var(--紫光);transition:transform var(--中) var(--緩動)}
+.品牌:hover .品牌圖示{transform:rotate(-12deg) scale(1.08)}
+.側欄標題{margin:36px 13px 10px;color:#a0a5b0;font-size:11px;font-weight:700;letter-spacing:.04em}
+.主選單,.平台選單{display:grid;gap:3px}
+.選單項目,.平台項目{position:relative;border:0;background:transparent;padding:11px 13px;border-radius:9px;color:#6f7482;text-align:left;font-size:14px;transition:background var(--快) var(--緩動2),color var(--快) var(--緩動2),transform var(--快) var(--緩動2)}
+.選單項目::before{content:"";position:absolute;left:-15px;top:50%;width:3px;height:0;background:var(--紫);border-radius:0 4px 4px 0;transform:translateY(-50%);transition:height var(--中) var(--緩動2)}
+.選單項目.啟用::before{height:58%}
+.選單項目:hover,.平台項目:hover{background:#f6f5fc;color:var(--墨);transform:translateX(2px)}
+.選單項目 span{font-size:19px;margin-right:9px;display:inline-block}
+.選單項目 b,.平台項目 b{float:right;font-size:11px;transition:transform var(--快)}
+.選單項目.啟用{background:var(--淡紫);color:var(--紫);font-weight:700}
+.選單項目.通知項目.有通知 b{background:var(--粉);color:#fff;border-radius:99px;padding:1px 7px;animation:徽章脈動 1.8s ease-in-out infinite}
+.平台項目 i{display:inline-block;width:10px;height:10px;margin-right:10px;border-radius:3px}
+@keyframes 徽章脈動{0%,100%{box-shadow:0 0 0 0 rgba(232,105,143,.45)}50%{box-shadow:0 0 0 5px rgba(232,105,143,0)}}
+.側欄底部{margin-top:auto}
+.示範匯入{width:100%;margin:0 0 10px;padding:10px;border:1px dashed #c3bcf3;border-radius:var(--圓-小);background:#faf9ff;color:var(--紫);font-size:11px;font-weight:700;transition:background var(--快),transform var(--快) var(--緩動2),border-color var(--快)}
+.示範匯入:hover{background:var(--淡紫);border-color:var(--紫);transform:translateY(-1px)}
+.示範匯入:active{transform:translateY(0) scale(.98)}
+.同步提示{display:flex;align-items:center;gap:9px;padding:12px;background:#f7faf8;border-radius:10px;color:#62776c}
+.同步提示>span{display:grid;place-items:center;width:20px;height:20px;border-radius:50%;background:#dff3e8;color:#31966b}
+.同步提示 b,.同步提示 small{display:block;font-size:11px}
+.同步提示 small{margin-top:2px;color:#99a79f;font-size:9px}
+.說明按鈕{width:100%;margin-top:10px;padding:8px;border:0;background:transparent;color:#8e94a0;font-size:12px;text-align:left;transition:color var(--快)}
+.說明按鈕:hover{color:var(--紫)}
+
+/* ---------- 主要內容 ---------- */
+main{margin-left:250px;min-height:100vh}
+.頂部{min-height:122px;padding:27px 5vw;display:flex;align-items:center;justify-content:space-between;background:#fff;border-bottom:1px solid var(--邊線);position:sticky;top:0;z-index:4;transition:background var(--中) var(--緩動2),box-shadow var(--中) var(--緩動2),backdrop-filter var(--中)}
+.頂部.捲動{background:rgba(255,255,255,.78);backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);box-shadow:var(--陰影-淺)}
+.麵包屑{margin:0 0 7px;color:#a3a7b0;font-size:12px}
+.麵包屑 span{color:var(--紫)}
+h1,h2,h3,p{margin-top:0}
+h1{margin-bottom:0;font-size:27px;letter-spacing:-.02em}
+#頁面標題{display:inline-block}
+.頂部操作{display:flex;gap:11px;align-items:center}
+.搜尋欄{display:flex;align-items:center;gap:7px;width:245px;padding:10px 12px;border:1px solid #e4e5eb;border-radius:9px;color:#a0a5b0;transition:border-color var(--快),box-shadow var(--快)}
+.搜尋欄:focus-within{border-color:var(--紫);box-shadow:0 0 0 4px var(--紫光)}
+.搜尋欄 input{width:100%;border:0;outline:0;color:var(--墨);font-size:12px;background:transparent}
+.新增按鈕,.儲存按鈕{border:0;border-radius:9px;background:linear-gradient(135deg,var(--紫),var(--深紫));color:#fff;padding:11px 16px;font-size:13px;font-weight:700;box-shadow:0 10px 20px -10px var(--紫光);transition:transform var(--快) var(--緩動2),box-shadow var(--快) var(--緩動2),filter var(--快)}
+.新增按鈕:hover,.儲存按鈕:hover{transform:translateY(-2px);box-shadow:0 16px 30px -12px var(--紫光);filter:brightness(1.05)}
+.新增按鈕:active,.儲存按鈕:active{transform:translateY(0) scale(.96)}
+.內容區{max-width:1250px;margin:auto;padding:30px 5vw 70px}
+
+/* ---------- 匯入通知橫幅 ---------- */
+.匯入通知{display:flex;align-items:center;gap:14px;margin-bottom:18px;padding:16px 18px;border:1px solid #d9d5ff;border-radius:var(--圓-中);background:linear-gradient(100deg,#f2f0ff,#fff);opacity:0;transform:translateY(-8px);animation:淡入下移 var(--慢) var(--緩動) .1s forwards}
+.通知鈴鐺{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--紫),var(--深紫));color:#fff;animation:鈴鐺搖擺 2.6s ease-in-out infinite}
+@keyframes 鈴鐺搖擺{0%,85%,100%{transform:rotate(0)}88%{transform:rotate(-12deg)}91%{transform:rotate(10deg)}94%{transform:rotate(-6deg)}97%{transform:rotate(0)}}
+.匯入通知 strong{font-size:13px}
+.匯入通知 strong span{color:var(--紫)}
+.匯入通知 p{margin:3px 0 0;color:#878b99;font-size:11px}
+.匯入通知 button{margin-left:auto;flex:none;border:0;background:transparent;color:var(--紫);font-size:12px;font-weight:800;transition:transform var(--快) var(--緩動2)}
+.匯入通知 button:hover{transform:translateX(3px)}
+.來源列{display:flex;align-items:center;gap:6px;margin-top:11px;color:#9b9fac;font-size:10px}
+.來源點{width:6px;height:6px;border-radius:50%;background:#6d62df;flex:none}
+
+/* ---------- 摘要列 ---------- */
+.摘要列{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.摘要列 article{display:flex;align-items:center;gap:15px;padding:20px;background:#fff;border:1px solid var(--邊線);border-radius:var(--圓-中);transition:transform var(--中) var(--緩動),box-shadow var(--中) var(--緩動),border-color var(--中);opacity:0;transform:translateY(16px);animation:淡入上移 var(--慢) var(--緩動) forwards}
+.摘要列 article:nth-child(1){animation-delay:.05s}
+.摘要列 article:nth-child(2){animation-delay:.14s}
+.摘要列 article:nth-child(3){animation-delay:.23s}
+.摘要列 article:hover{transform:translateY(-4px);box-shadow:var(--陰影-中);border-color:#e2e0f7}
+.摘要圖示{display:grid;place-items:center;width:44px;height:44px;border-radius:13px;font-size:21px;transition:transform var(--中) var(--緩動)}
+.摘要列 article:hover .摘要圖示{transform:scale(1.08) rotate(-4deg)}
+.摘要圖示.紫{color:var(--紫);background:var(--淡紫)}
+.摘要圖示.橘{color:#dc7c3a;background:var(--淡橘)}
+.摘要圖示.綠{color:var(--綠);background:var(--淡綠)}
+.摘要列 small{display:block;color:#8e93a0;font-size:12px}
+.摘要列 strong{display:block;margin:1px 0;font-size:25px;font-variant-numeric:tabular-nums;letter-spacing:-.02em}
+.摘要列 p{margin:0;color:#a1a5ae;font-size:10px}
+
+/* ---------- 好友列表 ---------- */
+.好友區塊{margin-top:34px}
+.列表工具列{display:flex;justify-content:space-between;align-items:end}
+.列表工具列 h2{margin:0 0 5px;font-size:19px;letter-spacing:-.01em}
+.列表工具列 p{margin:0;color:#989da8;font-size:12px}
+.工具按鈕組{display:flex;gap:7px}
+.工具按鈕組 button{border:1px solid #e3e5ea;background:#fff;border-radius:7px;padding:8px 10px;color:#707685;font-size:11px;transition:border-color var(--快),color var(--快),transform var(--快) var(--緩動2)}
+.工具按鈕組 button:hover{border-color:var(--紫);color:var(--紫);transform:translateY(-1px)}
+
+.分類篩選{display:flex;gap:8px;margin:23px 0 18px;overflow:auto;padding-bottom:2px}
+.分類按鈕{position:relative;overflow:hidden;isolation:isolate;flex:none;border:1px solid #e2e4e9;border-radius:var(--圓-膠);background:#fff;padding:7px 14px;color:#747987;font-size:12px;transition:color var(--中) var(--緩動),border-color var(--中) var(--緩動)}
+.分類按鈕::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--膠色,var(--紫));opacity:.1;transform:scaleX(0);transform-origin:left;transition:transform var(--中) var(--緩動)}
+.分類按鈕:hover::before{transform:scaleX(1)}
+.分類按鈕:hover{color:var(--墨)}
+.分類按鈕.啟用{border-color:var(--膠色,var(--紫));color:var(--膠色,var(--紫));font-weight:700}
+.分類按鈕.啟用::before{transform:scaleX(1);opacity:.14}
+
+.好友格線{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.好友卡{position:relative;padding:19px;background:#fff;border:1px solid var(--邊線);border-radius:var(--圓-中);opacity:0;transform:translateY(26px) scale(.97);transition:opacity var(--慢) var(--緩動),transform var(--慢) var(--緩動),box-shadow var(--中) var(--緩動2),border-color var(--快)}
+.好友卡.卡片可見{opacity:1;transform:translateY(0) scale(1)}
+.好友卡:hover{transform:translateY(-6px) scale(1.012);box-shadow:var(--陰影-中);border-color:#dedcf6}
+.好友卡.待歸類卡{border-color:#e6ddff;background:linear-gradient(180deg,#fbfaff,#fff 90px)}
+.卡片頂部{display:flex;align-items:flex-start;justify-content:space-between}
+.頭像{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;color:#fff;font-size:17px;font-weight:800;background:linear-gradient(135deg,var(--色,var(--紫)),color-mix(in srgb,var(--色,var(--紫)) 70%,#000));box-shadow:0 8px 18px -8px var(--色,var(--紫));transition:transform var(--中) var(--緩動)}
+.好友卡:hover .頭像{transform:scale(1.06) rotate(-3deg)}
+.平台標籤{display:inline-flex;align-items:center;gap:6px;padding:5px 9px;border-radius:7px;background:#f4f5f8;color:#777c89;font-size:10px;font-weight:600}
+.平台標籤 i{width:6px;height:6px;border-radius:50%;display:inline-block}
+.收藏鈕{position:absolute;right:17px;top:50px;border:0;background:transparent;color:#c9cbd3;font-size:20px;transition:transform var(--快) var(--緩動2),color var(--快)}
+.收藏鈕:hover{transform:scale(1.15)}
+.收藏鈕.已收藏{color:var(--粉)}
+.收藏鈕.跳動{animation:心跳 .5s var(--緩動2)}
+@keyframes 心跳{0%{transform:scale(1)}35%{transform:scale(1.45)}60%{transform:scale(.9)}100%{transform:scale(1)}}
+.好友名稱{margin:15px 0 3px;font-size:16px;letter-spacing:-.01em}
+.帳號{margin:0;color:#898f9a;font-size:12px}
+.好友卡 hr{margin:14px 0 12px;border:0;border-top:1px solid #f0f0f3}
+.卡片底部{display:flex;justify-content:space-between;align-items:center}
+.分類標籤{padding:5px 9px;border-radius:6px;background:color-mix(in srgb,var(--標籤色,#8b8fa3) 14%,#fff);color:var(--標籤色,#777b88);font-size:10px;font-weight:700}
+.日期{color:#aaadb6;font-size:10px}
+.備註{min-height:31px;margin:12px 0 0;color:#777d8a;font-size:11px;line-height:1.6}
+
+/* ---------- AI 判讀徽章（共同好友分類建議） ---------- */
+.AI徽章{margin-top:13px;padding:12px;border-radius:12px;background:linear-gradient(135deg,var(--淡紫),#fff);border:1px solid #e3ddff}
+.AI徽章-中性{background:#f7f7fb;border-color:var(--邊線)}
+.AI徽章頭{display:flex;align-items:flex-start;gap:9px}
+.AI圖示{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:var(--紫);color:#fff;font-size:12px;animation:AI閃爍 2.4s ease-in-out infinite}
+.AI徽章-中性 .AI圖示{background:#a7abb8;animation:none}
+@keyframes AI閃爍{0%,100%{box-shadow:0 0 0 0 var(--紫光)}50%{box-shadow:0 0 0 6px rgba(90,75,219,0)}}
+.AI徽章文字 b{display:block;font-size:11.5px;color:var(--墨)}
+.AI徽章文字 small{display:block;margin-top:2px;color:#8a8fa3;font-size:10px;line-height:1.5}
+.共同好友條{display:flex;gap:5px;margin:10px 0 2px}
+.共同好友點{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--色,#999);color:#fff;font-size:9px;font-weight:800;border:2px solid #fff;box-shadow:0 2px 6px -2px rgba(0,0,0,.25);margin-left:-7px;transition:transform var(--快) var(--緩動2)}
+.共同好友點:first-child{margin-left:0}
+.共同好友點:hover{transform:translateY(-3px) scale(1.1);z-index:2}
+.信心軌{height:5px;border-radius:99px;background:#e7e2ff;overflow:hidden;margin:9px 0 10px}
+.信心軌 i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--紫),var(--綠));width:0;transition:width 1s var(--緩動) .1s}
+.採用建議鈕{width:100%;border:0;border-radius:9px;background:var(--墨);color:#fff;padding:9px;font-size:11.5px;font-weight:700;transition:background var(--快),transform var(--快) var(--緩動2)}
+.採用建議鈕:hover{background:var(--紫);transform:translateY(-1px)}
+.採用建議鈕:active{transform:translateY(0) scale(.97)}
+
+.空白狀態{padding:75px 20px;text-align:center;background:#fff;border:1px dashed #d9dbe4;border-radius:var(--圓-中)}
+.空白狀態>span{font-size:36px;color:#a5a0e9;display:inline-block;animation:漂浮 3.6s ease-in-out infinite}
+@keyframes 漂浮{0%,100%{transform:translateY(0)}50%{transform:translateY(-9px)}}
+.空白狀態 h3{margin:9px 0 5px}
+.空白狀態 p{color:#9297a2;font-size:13px}
+
+/* ---------- 彈窗與表單 ---------- */
+.彈窗遮罩{position:fixed;z-index:10;inset:0;background:rgba(21,22,31,.4);backdrop-filter:blur(2px);opacity:0;transition:opacity var(--中) var(--緩動)}
+.彈窗遮罩:not([hidden]){opacity:1}
+.側邊表單{position:fixed;z-index:11;top:0;right:0;width:min(440px,100%);height:100%;padding:27px;background:#fff;box-shadow:var(--陰影-深);transform:translateX(110%);transition:transform var(--慢) var(--緩動);overflow-y:auto}
+.側邊表單.顯示{transform:translateX(0)}
+.表單標題{display:flex;justify-content:space-between;align-items:start;border-bottom:1px solid var(--邊線);padding-bottom:21px}
+.表單標題 p{margin:0 0 5px;color:var(--紫);font-size:11px;font-weight:700;letter-spacing:.03em}
+.表單標題 h2{margin:0;font-size:23px;letter-spacing:-.01em}
+.關閉按鈕{border:0;background:#f3f3f6;border-radius:50%;width:30px;height:30px;color:#777b85;font-size:20px;transition:background var(--快) var(--緩動2),transform var(--快) var(--緩動2),color var(--快)}
+.關閉按鈕:hover{background:var(--淡紫);color:var(--紫);transform:rotate(90deg)}
+
+.AI建議卡{margin-top:20px;padding:15px;border-radius:var(--圓-中);background:linear-gradient(135deg,var(--淡紫),#fdfcff);border:1px solid #e3ddff}
+.AI建議卡頭{display:flex;align-items:center;gap:9px;font-size:12.5px;font-weight:800;color:var(--墨)}
+.AI建議卡 p{margin:8px 0 0;font-size:11.5px;color:#75798c;line-height:1.6}
+.套用建議鈕{width:100%;margin-top:12px;border:1px solid var(--紫);border-radius:9px;background:#fff;color:var(--紫);padding:9px;font-size:11.5px;font-weight:700;transition:background var(--快),color var(--快)}
+.套用建議鈕:hover{background:var(--紫);color:#fff}
+
+form{display:grid;gap:17px;margin-top:24px}
+form label{display:grid;gap:7px;color:#595e6c;font-size:12px;font-weight:700}
+form input,form select,form textarea{width:100%;padding:11px;border:1px solid #e0e2e8;border-radius:8px;outline-color:var(--紫);color:var(--墨);background:#fff;font-size:13px;font-weight:400;transition:border-color var(--快),box-shadow var(--快)}
+form input:focus,form select:focus,form textarea:focus{border-color:var(--紫);box-shadow:0 0 0 4px var(--紫光)}
+form textarea{height:82px;resize:none}
+.收藏列{display:flex;align-items:center!important;grid-template-columns:auto auto 1fr;gap:7px!important}
+.收藏列 input{width:16px}
+.收藏列 span{color:var(--粉);font-size:17px}
+.儲存按鈕{margin-top:4px;padding:13px}
+
+.說明彈窗{position:fixed;z-index:12;top:50%;left:50%;width:min(380px,calc(100% - 36px));padding:34px 28px 28px;background:#fff;border-radius:20px;box-shadow:var(--陰影-深);transform:translate(-50%,-50%) scale(.94);opacity:0;text-align:center;transition:transform var(--中) var(--緩動),opacity var(--中) var(--緩動)}
+.說明彈窗:not([hidden]){transform:translate(-50%,-50%) scale(1);opacity:1}
+.說明彈窗 .關閉按鈕{position:absolute;top:14px;right:14px}
+.說明圖示{display:grid;place-items:center;width:52px;height:52px;margin:0 auto 17px;border-radius:16px;background:var(--淡紫);color:var(--紫);font-size:25px}
+.說明彈窗 p{color:#7d8290;font-size:13px;line-height:1.7}
+.手機選單{display:none}
+
+/* ---------- 進場動畫共用 ---------- */
+@keyframes 淡入上移{to{opacity:1;transform:translateY(0)}}
+@keyframes 淡入下移{to{opacity:1;transform:translateY(0)}}
+
+/* ---------- Toast 通知堆疊 ---------- */
+.toast堆疊{position:fixed;top:22px;right:22px;z-index:80;display:grid;gap:10px;max-width:320px}
+.toast{display:flex;align-items:flex-start;gap:10px;padding:13px 15px;background:#fff;border:1px solid var(--邊線);border-radius:var(--圓-中);box-shadow:var(--陰影-中);font-size:12px;color:var(--墨);transform:translateX(120%);opacity:0;transition:transform var(--中) var(--緩動),opacity var(--中) var(--緩動)}
+.toast.顯示{transform:translateX(0);opacity:1}
+.toast em{font-style:normal;flex:none;font-size:16px;line-height:1}
+.toast b{display:block;margin-bottom:2px}
+.toast small{color:#8a8fa3;font-size:10.5px}
+
+/* ---------- 彩帶慶祝效果 ---------- */
+.彩帶層{position:fixed;inset:0;pointer-events:none;z-index:90;overflow:hidden}
+.彩帶{position:absolute;width:7px;height:11px;border-radius:2px;animation:彩帶飄落 .95s var(--緩動2) forwards}
+@keyframes 彩帶飄落{to{transform:translate(var(--tx),var(--ty)) rotate(var(--rot));opacity:0}}
+
+@media(max-width:950px){.好友格線{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){
+  .側欄{transform:translateX(-100%);transition:transform .3s var(--緩動)}
+  .側欄.打開{transform:translateX(0)}
+  main{margin-left:0}
+  .手機選單{display:block;border:0;background:none;font-size:22px;margin-right:12px}
+  .頂部{min-height:82px;padding:17px 20px}
+  .頂部>div:first-of-type{margin-right:auto}
+  .頂部操作{gap:0}
+  .搜尋欄{width:36px;padding:8px;border:0}
+  .搜尋欄 input{display:none}
+  .新增按鈕{padding:10px 11px}
+  .新增按鈕 span{margin:0;font-size:21px}
+  .內容區{padding:22px 20px 50px}
+  .摘要列{grid-template-columns:1fr;gap:9px}
+  .摘要列 article{padding:15px}
+  .好友格線{grid-template-columns:1fr}
+  .工具按鈕組 button:first-child{display:none}
+  h1{font-size:22px}
+  .麵包屑{display:none}
+  .側邊表單{padding:22px}
+  .示範匯入{display:none}
+  .匯入通知{align-items:flex-start;padding:14px}
+  .匯入通知 p{line-height:1.5}
+  .匯入通知 button{padding:2px 0}
+  .toast堆疊{left:14px;right:14px;top:14px;max-width:none}
+}

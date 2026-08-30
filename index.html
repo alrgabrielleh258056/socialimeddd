@@ -4,9 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>好友小簿｜跨平台好友管理</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235a4bdb'/%3E%3Cstop offset='1' stop-color='%234335c2'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='9' fill='url(%23g)'/%3E%3Ctext x='16' y='22' font-size='18' text-anchor='middle' fill='white' font-family='sans-serif'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <div class="游標點"></div>
+  <div class="游標環"></div>
+  <div class="toast堆疊" id="toast堆疊" aria-live="polite"></div>
+  <div class="彩帶層" id="彩帶層"></div>
   <aside class="側欄">
     <a class="品牌" href="#首頁"><span class="品牌圖示">✦</span><span>好友小簿</span></a>
     <p class="側欄標題">我的整理</p>
@@ -23,7 +31,15 @@
     </section>
   </main>
   <div class="彈窗遮罩" id="彈窗遮罩" hidden></div>
-  <section class="側邊表單" id="新增表單" aria-hidden="true"><div class="表單標題"><div><p id="表單小標">建立新紀錄</p><h2 id="表單標題文字">新增好友</h2></div><button class="關閉按鈕" id="關閉新增">×</button></div><form id="好友表單"><label>顯示名稱<input name="姓名" required maxlength="30" placeholder="例如：林小晴"></label><label>社群平台<select name="平台" required><option>Instagram</option><option>LINE</option><option>Facebook</option><option>LinkedIn</option><option>Discord</option><option>其他</option></select></label><label>帳號或聯絡方式<input name="帳號" required maxlength="50" placeholder="例如：sunny_lin"></label><label>分類<select name="分類"><option>未歸類</option><option>朋友</option><option>廠商</option><option>工作</option><option>學校</option><option>興趣</option><option>家人</option></select></label><label>備註<textarea name="備註" maxlength="120" placeholder="在哪裡認識？有什麼想記下來的事？"></textarea></label><label class="收藏列"><input name="收藏" type="checkbox"><span>♡</span>加入我的收藏</label><button class="儲存按鈕" type="submit" id="儲存按鈕">儲存好友紀錄</button></form></section>
+  <section class="側邊表單" id="新增表單" aria-hidden="true"><div class="表單標題"><div><p id="表單小標">建立新紀錄</p><h2 id="表單標題文字">新增好友</h2></div><button class="關閉按鈕" id="關閉新增">×</button></div>
+    <div class="AI建議卡" id="AI建議卡" hidden>
+      <div class="AI建議卡頭"><span class="AI圖示">✦</span>AI 共同好友判讀</div>
+      <p id="AI建議文字"></p>
+      <div class="共同好友條" id="共同好友列"></div>
+      <div class="信心軌"><i id="AI信心條" style="width:0%"></i></div>
+      <button type="button" class="套用建議鈕" id="套用建議鈕">套用建議分類</button>
+    </div>
+    <form id="好友表單"><label>顯示名稱<input name="姓名" required maxlength="30" placeholder="例如：林小晴"></label><label>社群平台<select name="平台" required><option>Instagram</option><option>LINE</option><option>Facebook</option><option>LinkedIn</option><option>Discord</option><option>其他</option></select></label><label>帳號或聯絡方式<input name="帳號" required maxlength="50" placeholder="例如：sunny_lin"></label><label>分類<select name="分類"><option>未歸類</option><option>朋友</option><option>廠商</option><option>工作</option><option>學校</option><option>興趣</option><option>家人</option></select></label><label>備註<textarea name="備註" maxlength="120" placeholder="在哪裡認識？有什麼想記下來的事？"></textarea></label><label class="收藏列"><input name="收藏" type="checkbox"><span>♡</span>加入我的收藏</label><button class="儲存按鈕" type="submit" id="儲存按鈕">儲存好友紀錄</button></form></section>
   <section class="說明彈窗" id="說明彈窗" hidden><button class="關閉按鈕" id="關閉說明">×</button><span class="說明圖示">✦</span><h2>讓新朋友不再失聯</h2><p>每次新增好友後，花 10 秒記下認識的地方與分類。之後不論在哪個社群平台，都能快速找回這段連結。</p><button class="新增按鈕" id="知道了">知道了</button></section>
   <script src="script.js"></script>
 </body>
