@@ -7,8 +7,8 @@ const 預設好友 = [
   {姓名:"許嘉恩",平台:"Facebook",帳號:"jiaen.hsu",分類:"朋友",備註:"高中同學，最近開始一起運動。",日期:"2026-08-18",收藏:false,顏色:"#db9a57"}
 ];
 let 好友資料 = JSON.parse(localStorage.getItem("好友小簿資料")) || 預設好友;
-// 第一次開啟時放入一筆示範匯入，讓未歸類通知與整理流程可立即體驗。
-if(!localStorage.getItem("好友小簿示範已建立")){好友資料.unshift({姓名:"葉思妤",平台:"Instagram",帳號:"siyu.ye",分類:"未歸類",備註:"這筆是示範匯入資料：請選擇她與你的關係分類。",來源:"Instagram 新增連結匯入（示範）",日期:new Date().toISOString().slice(0,10),收藏:false,顏色:"#cf789d"});localStorage.setItem("好友小簿示範已建立","是");localStorage.setItem("好友小簿資料",JSON.stringify(好友資料));}
+// 示範模式會保留至少一筆待處理資料，讓首頁通知與分類流程每次都能展示。
+if(!好友資料.some(好友=>好友.分類==="未歸類")){好友資料.unshift({姓名:"葉思妤",平台:"Instagram",帳號:`demo.import.${好友資料.length+1}`,分類:"未歸類",備註:"這筆是示範匯入資料：請選擇她與你的關係分類。",來源:"Instagram 新增連結匯入（示範）",日期:new Date().toISOString().slice(0,10),收藏:false,顏色:"#cf789d"});localStorage.setItem("好友小簿資料",JSON.stringify(好友資料));}
 let 目前篩選 = "全部", 目前分類 = "全部", 由新到舊 = true, 編輯索引 = null;
 const 平台顏色 = {Instagram:"#e4769a",LINE:"#56ae7b",Facebook:"#5f86c6",LinkedIn:"#5981b7",Discord:"#8272c3",其他:"#87909d"};
 const 好友列表 = document.querySelector("#好友列表"), 空白狀態 = document.querySelector("#空白狀態"), 搜尋欄位 = document.querySelector("#搜尋欄位");
